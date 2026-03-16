@@ -1,0 +1,11 @@
+tensorflow
+tensorflow-federated
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+tqdm
+pillow
+jupyter
